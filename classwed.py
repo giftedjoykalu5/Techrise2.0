@@ -1,0 +1,23 @@
+pt1=("********************")
+pt2=("*  Emmanuel  joy   *")
+pt3=("*                 *")
+
+print(pt1)
+print(pt2)
+print(pt3)
+print(pt1)
+print(pt2)
+print(pt3)
+# print(pt3)*******************")
+# k2=("** LOVELY JOY        ***")
+# k3=("**    *              ***")
+# k4=("**  *   *     *   *   **")
+
+# print(k1)
+# print(k2)
+# print(k3)
+# print(k4)
+# print(k1)
+# print(k2)
+# print(k4)
+# print(k1)9
